@@ -1,4 +1,4 @@
-*** BIO DATA 
+### BIO DATA
 |Name|Laxmi.B.H|
 |----|---------|
 |Date of birth|13/02/2004|
